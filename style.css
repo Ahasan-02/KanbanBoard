@@ -1,0 +1,159 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,body{
+    height: 100%;
+    width: 100%;
+    background-color: rgb(7, 7, 7);
+    color: whitesmoke;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+main{
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    background-color: aqua;
+}
+
+:root{
+
+    /* color variable */
+    --bgColor:  rgb(7, 7, 7);
+    --textColor:  whitesmoke;
+    --sectionColor: #1c1a1a;
+    --btnBgcolor: rgb(23, 23, 23);
+
+    /* padding variables */
+    --padding-s: 10px;
+    --padding-m: 15px;
+    --padding-l: 20px;
+    --padding-xl: 25px;
+
+    /* border radius variable */
+    --borderR-s: 10px;
+    --borderR-m: 15px;
+    --borderR-l: 20px;
+    --borderR-xl: 25px;
+}
+
+.board{
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    padding: var(--padding-m);
+}
+.nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: var(--padding-s);
+}
+
+.addbtn{
+    background-color: var(--btnBgcolor);
+    border-radius: var(--borderR-s);
+    color: var(--textColor);
+    padding: var(--padding-s);
+    border: none;
+}
+
+
+.section{
+    display: flex;
+    padding: var(--padding-s);
+    flex-grow: 1;
+    gap: 10px;
+}
+
+.innersections{
+    flex-grow: 1;
+    background-color: var(--btnBgcolor);
+    border-radius: var(--borderR-s);
+    border-style: none;
+    padding: var(--padding-s);
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    width: 30%;
+}
+
+.heading{
+    display: flex;
+    justify-content: space-between;
+}
+
+.task{
+    padding: var(--padding-s);
+    background-color: rgb(41, 40, 40);
+    border-radius: var(--borderR-s);
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    cursor: grab;
+}
+
+.task button{
+    align-self: flex-end;
+    padding: 5px var(--padding-s);
+    border-radius: 5px;
+    border-style: none;
+    background-color: rgb(111, 35, 35);
+    color: whitesmoke;
+    cursor: pointer;
+}
+
+.hoverover{
+    border: 1px dashed white;
+}
+
+.modal{
+    position: fixed;
+    top: 0;
+    left: 0;
+    display: none;
+    flex-direction: column;
+    width: 100%;
+    height:100%;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+.active{
+      display: flex;
+}
+
+.bg{
+    position: absolute;
+    width: 100%;
+    height:100%;
+    background-color: rgba(31, 31, 31, 0.595);
+    backdrop-filter: blur(5px);
+}
+
+.center{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(0, 0, 0);
+    padding: var(--padding-xl);
+    border-radius: var(--borderR-s);
+    z-index: 1;
+}
+
+.center textarea, input{
+    background-color: var(--btnBgcolor);
+    width: 300px;
+    border: none;
+    outline: none;
+    color: var(--textColor);
+    padding: var(--padding-s);
+    border-radius: var(--borderR-s);
+} 
+

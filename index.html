@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kanban</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <div class="board">
+        <div class="nav">
+            <H1>KANBAN</H1>
+            <button id="mainbtn" class="addbtn">Add New Task</button>
+        </div>
+        <div class="section">
+            <div id="todo" class="innersections">
+                <div class="heading">
+                    <div class="left">To do</div>
+                    <div class="right">count</div>
+                </div>
+            </div>
+            <div id="progress" class="innersections">
+                <div class="heading">
+                    <div class="left"> In Progress </div>
+                    <div class="right">count</div>
+                </div>
+            </div>
+            <div id="completed" class="innersections">
+                <div class="heading">
+                    <div class="left"> Completed </div>
+                    <div class="right">count</div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="modal">
+        <div class="bg"></div>
+        <div class="center">
+            <input id="title" type="text" placeholder="Task Title">
+            <textarea id="desc" name="Task Description" id=""></textarea>
+            <button id="modalbtn" class="addbtn"> Add Task </button>
+        </div>
+    </div>
+    
+   
+
+    <script src="script.js"></script>
+</body>
+</html>
