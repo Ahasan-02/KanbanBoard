@@ -46,7 +46,8 @@ The `counts()` function selects all task elements in each column and updates the
 ### 4. Data Storage
 Task information is collected from the DOM, converted into JavaScript objects, and stored as JSON in browser Local Storage using `localStorage.setItem()`.
 
-**Note:** Saving is implemented, but restoring task cards from Local Storage after a page refresh is not yet fully implemented.
+## Live Link
+- https://ahasan-02.github.io/kanbanBoard/
 
 
 ##  Concepts Practiced
